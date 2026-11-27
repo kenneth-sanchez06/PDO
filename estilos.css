@@ -1,0 +1,25 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 35px;
+}
+table{
+    border-collapse: collapse;
+    width: 100%;
+}
+td,th{
+    border: 1px solid #000000;
+    padding: 15px;
+}
+th{
+    background-color: #d9c2c2;
+}
+a{
+    margin-right: 10px;
+}
+.btn{
+    display: inline-block;
+    padding: 18px 15px;
+    background-color: #f52e2e;
+    text-decoration: none;
+    border-radius: 5px;
+}
