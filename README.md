@@ -27,7 +27,7 @@ Aplicación web ligera desarrollada en **PHP** con **PDO (`MySQL`)**, **HTML5** 
 
 ---
 
-## Vista Previa e Instalación Local
+## Instalación Local
 - Clonar o descargar el proyecto en tu servidor local:**
    Coloca los archivos en tu directorio web (por ejemplo, en XAMPP/Apache) manteniendo la estructura esperada por las rutas relativas:
    * `index.php`, `create.php`, `edit.php`, `delete.php` y `css/estilos.css` en la carpeta pública (por ejemplo, `public/` o raíz del proyecto).
